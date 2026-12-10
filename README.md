@@ -10,8 +10,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/films-dark.svg?v=9b9afd93">
-  <img alt="The last films I watched, from Letterboxd" src="assets/films-light.svg?v=fbf9c7bd" width="520">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/films-dark.svg?v=0eecd88a">
+  <img alt="The last films I watched, from Letterboxd" src="assets/films-light.svg?v=0b2d66a1" width="520">
 </picture>
 
 <br><br>
